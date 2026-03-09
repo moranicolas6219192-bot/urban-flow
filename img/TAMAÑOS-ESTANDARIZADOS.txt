@@ -1,0 +1,143 @@
+📐 TAMAÑOS ESTANDARIZADOS DE ICONOS - URBAN FLOW
+=================================================
+
+Todos los iconos han sido estandarizados para mantener consistencia visual en todo el sitio.
+
+🖥️ TAMAÑOS EN DESKTOP (pantallas > 768px):
+-------------------------------------------
+
+1. LOGO PRINCIPAL (Hero)
+   - Tamaño: 200x200px
+   - Ubicación: Sección Hero (parte superior)
+   - Efecto: Flotante con rotación en scroll
+
+2. LOGO FOOTER
+   - Tamaño: 100x100px
+   - Ubicación: Pie de página
+   - Efecto: Pulso suave
+
+3. ICONOS DE COLECCIONES (Servicios)
+   - Tamaño: 80x80px
+   - Cantidad: 4 iconos
+   - Archivos: icon-tshirt.png, icon-hoodie.png, icon-pants.png, icon-accessories.png
+   - Efecto: Escala y rotación al hover
+
+4. ICONOS DE CONTACTO (Títulos)
+   - Tamaño: 32x32px
+   - Cantidad: 3 iconos
+   - Archivos: icon-location.png, icon-contact.png, icon-social.png
+   - Ubicación: Junto a títulos de sección de contacto
+
+5. ICONOS DE REDES SOCIALES (Sección Contacto)
+   - Tamaño: 32x32px
+   - Cantidad: 3 iconos
+   - Archivos: icon-instagram.png, icon-tiktok.png, icon-facebook.png
+   - Efecto: Desplazamiento horizontal al hover
+
+6. ICONOS DE REDES SOCIALES (Footer)
+   - Tamaño: 40x40px
+   - Cantidad: 3 iconos
+   - Archivos: icon-instagram.png, icon-tiktok.png, icon-facebook.png
+   - Efecto: Elevación y escala al hover
+   - Filtro: Convertidos a blanco
+
+📱 TAMAÑOS EN MÓVIL (pantallas ≤ 768px):
+-----------------------------------------
+
+1. LOGO PRINCIPAL (Hero)
+   - Tamaño: 120x120px (reducido desde 200px)
+
+2. LOGO FOOTER
+   - Tamaño: 80x80px (reducido desde 100px)
+
+3. ICONOS DE COLECCIONES
+   - Tamaño: 64x64px (reducido desde 80px)
+
+4. ICONOS DE CONTACTO
+   - Tamaño: 28x28px (reducido desde 32px)
+
+5. ICONOS DE REDES SOCIALES (Contacto)
+   - Tamaño: 28x28px (reducido desde 32px)
+
+6. ICONOS DE REDES SOCIALES (Footer)
+   - Tamaño: 32x32px (reducido desde 40px)
+
+🎨 PROPIEDADES CSS APLICADAS:
+-----------------------------
+
+Todos los iconos tienen:
+✓ object-fit: contain (mantiene proporciones)
+✓ flex-shrink: 0 (no se comprimen en flex)
+✓ transition: transform 0.3s ease (animaciones suaves)
+
+📏 ESPACIADO ESTANDARIZADO:
+--------------------------
+
+- Gap entre icono y texto: 12px
+- Margen inferior de iconos de servicio: 20px
+- Gap entre iconos de redes sociales (footer): 20px
+- Gap entre iconos de redes sociales (contacto): 15px
+
+🎯 RECOMENDACIONES PARA CREAR ICONOS:
+-------------------------------------
+
+1. FORMATO: PNG con fondo transparente
+2. RESOLUCIÓN: 2x el tamaño mostrado (para pantallas retina)
+   - Logo principal: 400x400px (se muestra a 200x200px)
+   - Iconos de colecciones: 160x160px (se muestran a 80x80px)
+   - Iconos de contacto: 64x64px (se muestran a 32x32px)
+   - Iconos de redes: 80x80px (se muestran a 40x40px)
+
+3. PESO: Optimizar para web (< 50KB por icono)
+
+4. ESTILO: Minimalista, líneas limpias, blanco/negro
+
+5. ÁREA DE SEGURIDAD: Dejar 10% de padding interno para que no se corten
+
+📊 RESUMEN DE ARCHIVOS NECESARIOS:
+----------------------------------
+
+LOGO:
+[ ] img/logo.png (400x400px @2x)
+
+COLECCIONES (160x160px @2x):
+[ ] img/icon-tshirt.png
+[ ] img/icon-hoodie.png
+[ ] img/icon-pants.png
+[ ] img/icon-accessories.png
+
+CONTACTO (64x64px @2x):
+[ ] img/icon-location.png
+[ ] img/icon-contact.png
+[ ] img/icon-social.png
+
+REDES SOCIALES (80x80px @2x):
+[ ] img/icon-instagram.png
+[ ] img/icon-tiktok.png
+[ ] img/icon-facebook.png
+
+Total: 11 archivos de imagen
+
+✅ VENTAJAS DE LA ESTANDARIZACIÓN:
+----------------------------------
+
+✓ Consistencia visual en todo el sitio
+✓ Mejor experiencia de usuario
+✓ Fácil mantenimiento
+✓ Responsive automático
+✓ Carga optimizada
+✓ Animaciones uniformes
+
+🔧 MODIFICAR TAMAÑOS:
+--------------------
+
+Si necesitas ajustar los tamaños, edita estas clases en styles.css:
+
+- .hero-logo (línea ~90)
+- .footer-logo (línea ~560)
+- .service-icon img (línea ~275)
+- .info-icon (línea ~495)
+- .social-icon-img (línea ~520)
+- .footer-social a img (línea ~590)
+
+Y sus versiones responsive en @media (max-width: 768px) (línea ~600)
